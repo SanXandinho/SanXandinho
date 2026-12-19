@@ -49,19 +49,11 @@ def card(name_with_owner, repo_url):
         f"?username={owner}&repo={repo}&theme=github_dark"
         f"&description_lines_count={DESC_LINES}"
     )
-    return f'  <a href="{repo_url}"><img height="{CARD_HEIGHT}" src="{img}" /></a>'
+    return f'[<img height="{CARD_HEIGHT}" src="{img}" alt="Readme Card" />]({repo_url})'
 
 
 lines = [card(name, url) for name, url in repos.items()]
-
-if lines:
-    new_content = (
-        '<div style="display: flex; flex-wrap: wrap; gap: 10px;">\n'
-        + "\n".join(lines[:4])
-        + "\n</div>"
-    )
-else:
-    new_content = "_No recent activity._"
+new_content = "\n".join(lines[:4]) if lines else "_No recent activity._"
 
 with open("README.md", "r", encoding="utf-8") as f:
     content = f.read()
