@@ -6,6 +6,10 @@ import re
 TOKEN = os.environ["GH_TOKEN"]
 USERNAME = os.environ["GITHUB_REPOSITORY_OWNER"]
 
+CARD_HEIGHT = 120
+DESC_LINES = 2
+
+
 def graphql(query):
     req = urllib.request.Request(
         "https://api.github.com/graphql",
@@ -13,6 +17,7 @@ def graphql(query):
         headers={"Authorization": f"bearer {TOKEN}", "Content-Type": "application/json"}
     )
     return json.loads(urllib.request.urlopen(req).read())
+
 
 query = f"""
 {{
@@ -36,16 +41,27 @@ for item in data["commitContributionsByRepository"] + data["pullRequestContribut
     r = item["repository"]
     repos[r["nameWithOwner"]] = r["url"]
 
+
 def card(name_with_owner, repo_url):
     owner, repo = name_with_owner.split("/", 1)
     img = (
         "https://github-readme-stats.vercel.app/api/pin/"
         f"?username={owner}&repo={repo}&theme=github_dark"
+        f"&description_lines_count={DESC_LINES}"
     )
-    return f'[![Readme Card]({img})]({repo_url})'
+    return f'  <a href="{repo_url}"><img height="{CARD_HEIGHT}" src="{img}" /></a>'
+
 
 lines = [card(name, url) for name, url in repos.items()]
-new_content = "\n".join(lines[:5]) if lines else "_No recent activity._"
+
+if lines:
+    new_content = (
+        '<div style="display: flex; flex-wrap: wrap; gap: 10px;">\n'
+        + "\n".join(lines[:4])
+        + "\n</div>"
+    )
+else:
+    new_content = "_No recent activity._"
 
 with open("README.md", "r", encoding="utf-8") as f:
     content = f.read()
