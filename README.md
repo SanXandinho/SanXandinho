@@ -8,10 +8,8 @@
 
 ### Recent Activity
 <!--START_SECTION:recent-->
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <a href="https://github.com/SanXandinho/SanXandinho"><img height="120" src="https://github-readme-stats.vercel.app/api/pin/?username=SanXandinho&repo=SanXandinho&theme=github_dark&description_lines_count=2" /></a>
-  <a href="https://github.com/mytypy/Archivist"><img height="120" src="https://github-readme-stats.vercel.app/api/pin/?username=mytypy&repo=Archivist&theme=github_dark&description_lines_count=2" /></a>
-  <a href="https://github.com/dotmmd/dotmmd"><img height="120" src="https://github-readme-stats.vercel.app/api/pin/?username=dotmmd&repo=dotmmd&theme=github_dark&description_lines_count=2" /></a>
-  <a href="https://github.com/sirius-leto-26/VisionPaint"><img height="120" src="https://github-readme-stats.vercel.app/api/pin/?username=sirius-leto-26&repo=VisionPaint&theme=github_dark&description_lines_count=2" /></a>
-</div>
+[<img height="120" src="https://github-readme-stats.vercel.app/api/pin/?username=SanXandinho&repo=SanXandinho&theme=github_dark&description_lines_count=2" alt="Readme Card" />](https://github.com/SanXandinho/SanXandinho)
+[<img height="120" src="https://github-readme-stats.vercel.app/api/pin/?username=mytypy&repo=Archivist&theme=github_dark&description_lines_count=2" alt="Readme Card" />](https://github.com/mytypy/Archivist)
+[<img height="120" src="https://github-readme-stats.vercel.app/api/pin/?username=dotmmd&repo=dotmmd&theme=github_dark&description_lines_count=2" alt="Readme Card" />](https://github.com/dotmmd/dotmmd)
+[<img height="120" src="https://github-readme-stats.vercel.app/api/pin/?username=sirius-leto-26&repo=VisionPaint&theme=github_dark&description_lines_count=2" alt="Readme Card" />](https://github.com/sirius-leto-26/VisionPaint)
 <!--END_SECTION:recent-->
