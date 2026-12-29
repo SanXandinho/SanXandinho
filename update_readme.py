@@ -52,7 +52,7 @@ def card(name_with_owner, repo_url):
     return f'[<img height="{CARD_HEIGHT}" src="{img}" alt="Readme Card" />]({repo_url})'
 
 
-lines = [card(name, url) for name, url in repos.items()]
+lines = [card(name, url) for name, url in repos.items() if ".github" not in name and USERNAME not in name]
 new_content = "\n".join(lines[:4]) if lines else "_No recent activity._"
 
 with open("README.md", "r", encoding="utf-8") as f:
