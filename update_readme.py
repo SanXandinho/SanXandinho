@@ -45,7 +45,7 @@ for item in data["commitContributionsByRepository"] + data["pullRequestContribut
 def card(name_with_owner, repo_url):
     owner, repo = name_with_owner.split("/", 1)
     img = (
-        "https://github-readme-stats.vercel.app/api/pin/"
+        "https://github-stats-extended.vercel.app/api/pin/"
         f"?username={owner}&repo={repo}&theme=github_dark"
         f"&description_lines_count={DESC_LINES}"
     )
