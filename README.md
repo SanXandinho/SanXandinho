@@ -1,10 +1,17 @@
-<img src="https://readme-typing-svg.demolab.com?font=SF+Mono&duration=4000&pause=200&color=ffffff&background=0D1117&center=false&vCenter=true&width=400&height=25&lines=>+Hi+there!;>+It's+SanXandinho!;" alt="Hi there!"/>
-
-### Stack
+<table>
+<tr>
+<td valign="top">
+<img src="https://readme-typing-svg.demolab.com?font=SF+Mono&duration=4000&pause=200&color=ffffff&background=0D1117&center=false&vCenter=true&width=400&height=30&lines=>+Hi+there!;>+It's+SanXandinho!;" alt="Hi there!"/>
+<h3>Stack</h3>
 <img src="https://skillicons.dev/icons?i=py,docker,md,fastapi,flask"/>
-
-### Tools
+<h3>Tools</h3>
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,discord"/>
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/SanXandinho/SanXandinho/main/output/bonsai-growth.gif" alt="git-bonsai"/>
+</td>
+</tr>
+</table>
 
 ### Recent Activity
 <!--START_SECTION:recent-->
